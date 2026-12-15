@@ -1,4 +1,14 @@
-# softreset
+<img src="docs/readme/cover.svg" width="100%" alt="softreset — project illustration">
+
+<p><a href="#install-and-run"><b>Get started</b></a> · <a href="#what-is-built">Feature guide</a> · <a href="#verification-status">Verification</a> · <a href="https://github.com/fuckcatto/app">Windows console ↗</a></p>
+
+A browser-based technician workspace for structured diagnosis, session notes, measured comparisons and customer reports. **It does not directly scan or modify the PC.**
+
+<details><summary>Which Softreset project do I need?</summary>
+
+This repository is the local-first web workspace. The separate Windows console is a native diagnostic utility. They are distinct applications, not duplicate repositories.
+
+</details>
 
 An internal workspace for technicians who maintain Windows PCs remotely. It runs diagnostic workflows, keeps a software library and a set of step-by-step procedures, records customer sessions, and produces a printable customer report.
 
