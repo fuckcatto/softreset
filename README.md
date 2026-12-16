@@ -1,6 +1,6 @@
 <img src="docs/readme/cover.svg" width="100%" alt="Softreset — project illustration">
 
-<img src="docs/readme/access.svg" width="100%" alt="CLOSED SOURCE — Use the products as intended · source modification restricted">
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED SOURCE — Public workspace · restricted Windows console">
 
 <p><a href="#workspace"><img src="docs/readme/action-0.svg" width="180" alt="Workspace"></a> <a href="docs/console.md"><img src="docs/readme/action-1.svg" width="180" alt="Console"></a> <a href="#project-rules"><img src="docs/readme/action-2.svg" width="180" alt="Restrictions"></a></p>
 
@@ -14,17 +14,17 @@ The web workspace documents diagnostics, procedures and reports. It does not dir
 
 ## Console
 
-The native console is the Windows diagnostic component of Softreset. [Read the console overview](docs/console.md). The historical console repository remains separate until its source and releases can be migrated safely.
+The native console is the restricted Windows diagnostic component of Softreset; it is not for public use. [Read the console overview](docs/console.md). The historical console repository remains separate until its source and releases can be migrated safely.
 
 <details><summary>Product boundary</summary>
 
-The workspace and console are separate implementations of one product family. Available builds may be used as intended; the underlying source is proprietary.
+The workspace and console are separate implementations of one product family. The web workspace may be used as intended. The Windows console is restricted to authorized users. Both implementations are proprietary.
 
 </details>
 
 ## Project rules
 
-- You may use available Softreset products as intended.
+- You may use the web workspace as intended. The Windows console is not authorized for public use, downloading or installation.
 - Do not copy, modify, reuse, redistribute or repackage Softreset source code without permission.
 - Only perform diagnostic or administrative changes on devices you own or are authorized to manage.
 
