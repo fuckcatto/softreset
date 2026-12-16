@@ -1,6 +1,6 @@
 <img src="docs/readme/cover.svg" width="100%" alt="Softreset — project illustration">
 
-<img src="docs/readme/access.svg" width="100%" alt="CLOSED · NOT FOR PUBLIC USE — Both workspace and Windows console are restricted">
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED SOURCE — Use the products as intended · source modification restricted">
 
 <p><a href="#workspace"><img src="docs/readme/action-0.svg" width="180" alt="Workspace"></a> <a href="docs/console.md"><img src="docs/readme/action-1.svg" width="180" alt="Console"></a> <a href="#project-rules"><img src="docs/readme/action-2.svg" width="180" alt="Restrictions"></a></p>
 
@@ -18,12 +18,18 @@ The native console is the Windows diagnostic component of Softreset. [Read the c
 
 <details><summary>Product boundary</summary>
 
-Softreset is restricted development software, not a public download. The two components are separate implementations of one product family. Documentation here does not grant access or permission.
+The workspace and console are separate implementations of one product family. Available builds may be used as intended; the underlying source is proprietary.
 
 </details>
 
 ## Project rules
 
-- Neither the workspace nor the Windows console is authorized for public use, installation or testing.
-- No redistribution, modification, repackaging or use on customer devices without explicit owner authorization.
-- Existing public repository files and release artifacts are not permission to use the software. Access restrictions require private repository settings.
+- You may use available Softreset products as intended.
+- Do not copy, modify, reuse, redistribute or repackage Softreset source code without permission.
+- Only perform diagnostic or administrative changes on devices you own or are authorized to manage.
+
+<details><summary>Workspace setup</summary>
+
+For the web workspace, run `npm install` and `npm run dev` from the project directory. The workspace stores data locally in the browser and does not directly inspect or change a PC.
+
+</details>
